@@ -1,0 +1,11 @@
+.env
+.env.*
+*.enc
+*.pem
+*.key
+*.log
+.DS_Store
+node_modules/
+coverage/
+broker-import.json
+src/scope.local.mjs

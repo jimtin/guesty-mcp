@@ -1,0 +1,1 @@
+Run ./verify.sh (pinned Docker images, network disabled) as the canonical gate. Use synthetic fixtures only. Runtime has no package dependencies. Don't put tokens, identifiers tied to bookings, raw guest records, or personal data in this directory. No network-accessible server, automatic Guesty auth, or provider mutation is in the authorized phase.
